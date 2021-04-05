@@ -120,7 +120,7 @@ Information about the virtual cluster that is available after deployment. Status
 | **pvc**<br/>string                | The name of the [PersistentVolumeClaim](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.15/#persistentvolumeclaim-v1-core) object, if any, used for persistent shared storage of some of this role member's filesystem directories. |
 | | **properties supported by KD v0.5.0+ below** |
 | **authToken**<br/>string          | A UUID generated for this member if any of its service endpoints have hasAuthToken set true in the app definition. To be used as a simple method of authenticating to those endpoints. This token will also be visible within the app container for this member (through configcli) and visible as the value of the kubedirector.hpe.com/kd-auth-token annotation on the member's Service. |
-| **BlockDevicePaths<br/>[]string          | A slice of the full paths where volume devices are mounted. This field is absent if no volume device is to be mounted. The slice looks like: [ `pathPrefix0`, `pathPrefix1`, ..., `pathPrefixn` ]. This slice will also be visible in the app container for this member through configmeta.json.  |
+| **BlockDevicePaths**<br/>[]string          | A slice of the full paths where volume devices are mounted. This field is absent if no volume device is to be mounted. The slice looks like: [ `pathPrefix0`, `pathPrefix1`, ..., `pathPrefixn` ]. This slice will also be visible in the app container for this member through configmeta.json.  |
 
 ### RoleStatus
 | Field                                               | Description   |
